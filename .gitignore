@@ -1,0 +1,29 @@
+# Зависимости (на будущее)
+node_modules/
+
+# Сборка проекта
+dist/
+build/
+
+# Локальные настройки
+.env
+.env.*
+!.env.example
+
+# Логи
+*.log
+
+# Временные файлы
+*.tmp
+*.bak
+
+# Личные заметки и планы
+Anton_Z24_strategiya_i_kontekst*.md
+
+# Настройки редакторов
+.vscode/
+.idea/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
