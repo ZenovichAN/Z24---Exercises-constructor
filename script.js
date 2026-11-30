@@ -11,6 +11,7 @@ const exercises = [
   { name: "Приседания", reps: 12 },
   { name: "Тяга", reps: 10 },
 ];
+
 renderExercises();
 addExerciseButton.addEventListener("click", function () {
   const name = exerciseName.value.trim();
