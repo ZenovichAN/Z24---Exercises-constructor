@@ -1,0 +1,40 @@
+.header {
+    background-color: #20282b;
+    color: white;
+    padding: 16px;
+}
+
+.header__content {
+    width: min(100%, 1200px);
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header__icon {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background-color: #b7e36c;
+    color: #20282b;
+}
+
+.header__brand {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.header__logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.header__subtitle {
+    font-size: 12px;
+    color: #b5c0c0;
+}
