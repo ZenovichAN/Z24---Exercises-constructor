@@ -1,5 +1,6 @@
 import { exercises, getTotalReps } from "./exercises.js";
 import { renderExercises } from "./render.js";
+import { catalogExercises } from "./catalog.js";
 
 const result = document.getElementById("result");
 const exerciseList = document.getElementById("exerciseList");
@@ -8,6 +9,7 @@ const exerciseReps = document.getElementById("exerciseReps");
 const addExerciseButton = document.getElementById("addExerciseButton");
 const button = document.getElementById("countButton");
 const input = document.getElementById("inputField");
+const catalog = document.querySelector("#exerciseCatalog");
 
 function deleteExercise(index) {
   exercises.splice(index, 1);
@@ -25,12 +27,12 @@ addExerciseButton.addEventListener("click", function () {
     return;
   } // проверка на пустое имя, количество повторений упражнений (не ноль и не минус), Это выражение возвращает true, когда число не целое
 
-for (let i = 0; i < exercises.length; i++){
-if (exercises[i].name.toLowerCase() === name.toLowerCase()){
-    alert("такое упражнение уже есть");
-    return;
-}
-}
+  for (let i = 0; i < exercises.length; i++) {
+    if (exercises[i].name.toLowerCase() === name.toLowerCase()) {
+      alert("такое упражнение уже есть");
+      return;
+    }
+  }
 
   exercises.push({ name, reps });
   renderExercises(exercises, exerciseList, deleteExercise);
@@ -54,3 +56,35 @@ button.addEventListener("click", function () {
 
   result.textContent = `Общее количество повторений: ${totalReps}`;
 });
+
+let selectedExercise = null;
+let selectedCard = null;
+
+for (let i = 0; i < catalogExercises.length; i++) {
+  const card = document.createElement("button");
+  const image = document.createElement("img");
+  const media = document.createElement("span");
+  const name = document.createElement("span");
+  name.textContent = catalogExercises[i].name;
+  media.className = "exercise-card__media";
+  name.className = "exercise-card__name";
+  card.className = "exercise-card";
+
+  image.src = catalogExercises[i].image;
+  media.append(image);
+  card.append(media);
+  card.append(name);
+  catalog.append(card);
+
+card.addEventListener("click", function (){
+selectedExercise = catalogExercises[i];
+
+card.classList.add("exercise-card--selected");
+if (selectedCard !== null) {
+    selectedCard.classList.remove("exercise-card--selected");
+}
+
+card.classList.toggle("exercise-card--selected");
+console.log(selectedExercise);
+  });
+}
