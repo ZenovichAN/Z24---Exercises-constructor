@@ -5,7 +5,7 @@
     gap: 8px;
     min-width: 0;
     padding: 0;
-    border: 1px solid black;
+    /* border: 1px solid black; */
     border-radius: 10%;
     background: transparent;
     cursor: pointer;
@@ -36,7 +36,7 @@
 }
 
 .exercise-catalog__list{
-   border: 1px solid black;
+   /* border: 1px solid black; */
    display: flex;
    
    gap: 10px;

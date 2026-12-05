@@ -78,13 +78,14 @@ for (let i = 0; i < catalogExercises.length; i++) {
 
 card.addEventListener("click", function (){
 selectedExercise = catalogExercises[i];
-
-card.classList.add("exercise-card--selected");
 if (selectedCard !== null) {
     selectedCard.classList.remove("exercise-card--selected");
+   
 }
+card.classList.add("exercise-card--selected");
+ selectedCard = card;
 
-card.classList.toggle("exercise-card--selected");
-console.log(selectedExercise);
+exerciseName.value = selectedExercise.name;
+
   });
 }

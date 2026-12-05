@@ -4,10 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./css/main.css">
     <link rel="stylesheet" href="./css/header.css">
     <link rel="stylesheet" href="./css/banner.css">
     <link rel="stylesheet" href="./css/catalog.css">
+    <link rel="stylesheet" href="./css/constructor.css">
     <link rel="stylesheet" href="./css/footer.css">
     <title>Z24 - Constructor exercises</title>
 </head>
@@ -42,21 +43,26 @@
             <h2>Выбери упражнение</h2>
 
             <div class="exercise-catalog__list" id="exerciseCatalog">
-                
+
             </div>
         </section>
-        <h1>Z24 - Exercises constructor</h1>
-        <label for="inputField">Количество кругов:</label>
-        <input type="number" id="inputField" min="1" placeholder="введите число кругов">
-        <button id="countButton">Count</button>
+        <h1>Exercises constructor</h1>
+        <div class="field">
+            <label for="inputField">Количество кругов:</label>
+            <input type="number" id="inputField" min="1" placeholder="введите число кругов">
+        </div>
 
-        <label for="exerciseName">Название урпажнения:</label>
-        <input type="text" id="exerciseName">
-
-        <label for="exerciseReps">Количество повторений:</label>
-        <input type="number" id="exerciseReps" min="1">
+        <div class="field">
+            <label for="exerciseName">Название упражнения:</label>
+            <input type="text" id="exerciseName" readonly>
+        </div>
+        <div class="field">
+            <label for="exerciseReps">Количество повторений:</label>
+            <input type="number" id="exerciseReps" min="1">
+        </div>
 
         <button id="addExerciseButton">Добавить упражнение</button>
+        <button id="countButton">Count</button>
         <p id="result"></p>
 
         <h2>Моя тренировка</h2>

@@ -12,6 +12,7 @@ body {
 }
 
 .container {
+ 
     width: min(100% - 32px, 1200px);
     margin: 24px auto;
     padding: 24px;
