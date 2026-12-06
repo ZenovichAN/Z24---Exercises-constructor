@@ -24,6 +24,14 @@ body {
 display: flex;
 gap: 16px;
 margin-bottom: 16px;
-justify-content: space-around;
+/* justify-content: space-around; */
+flex-grow: 1; /* позволяет элементу увеличиваться, занимая доступное место внутри flex*/
 margin-top: 40px;
+flex-wrap: wrap;
+}
+
+.exercise-constructor,
+.my-treining{
+    flex-grow: 1; /* позволяет элементу увеличиваться, занимая доступное место внутри flex*/
+    flex-basis: 300px; /*задает исходный размер элемента вдоль главной оси Flexbox. с базовой ширины 300px, а если остается свободное место — может увеличиваться*/
 }

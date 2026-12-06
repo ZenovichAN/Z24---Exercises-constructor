@@ -10,6 +10,8 @@ const addExerciseButton = document.getElementById("addExerciseButton");
 const button = document.getElementById("countButton");
 const input = document.getElementById("inputField");
 const catalog = document.querySelector("#exerciseCatalog");
+const modeRounds = document.getElementById("modeRounds");
+const modeTime = document.getElementById("modeTime");
 
 function deleteExercise(index) {
   exercises.splice(index, 1);
@@ -89,3 +91,17 @@ exerciseName.value = selectedExercise.name;
 
   });
 }
+
+modeTime.addEventListener("change", function(){
+  if (modeTime.checked){
+    console.log("Выбран режим по времени");
+  } 
+  
+});
+
+modeRounds.addEventListener("change", function(){
+  if (modeRounds.checked){
+    console.log("Выбран режим по кругам");
+  } 
+  
+});

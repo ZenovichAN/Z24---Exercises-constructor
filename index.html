@@ -45,9 +45,9 @@
             <div class="exercise-catalog__list" id="exerciseCatalog">
 
             </div>
-        </section class="constructor-exercises">
+        </section>
         <div class="two-blocks">
-            <section>
+            <section class="exercise-constructor">
                 <h2>Exercises constructor</h2>
                 <div class="field">
                     <label for="inputField">Количество кругов:</label>
@@ -65,6 +65,19 @@
 
                 <button id="addExerciseButton">Добавить упражнение</button>
                 <button id="countButton">Count</button>
+
+                <div class="field radio-class" >
+                    <label for="modeRounds"> По кругам</label>
+                    <input type="radio" id="modeRounds" name="trainingMode" value="rounds" checked>
+                </div>
+                <div class="field radio-class">
+                    <label for="modeTime"> По времени</label>
+                    <input type="radio" id="modeTime" name="trainingMode" value="time">
+                </div>
+                <div class="field">
+                    <Label for="trainingMinutes">Продолжительность тренировки</Label>
+                    <input type="number" id="trainingMinutes" min="1">
+                </div>
                 <p id="result"></p>
             </section>
 
