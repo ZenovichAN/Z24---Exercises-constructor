@@ -40,35 +40,39 @@
     </div>
     <main class="container">
         <section class="exercise-catalog">
-            <h2>Выбери упражнение</h2>
+            <h1>Выбери упражнение</h1>
 
             <div class="exercise-catalog__list" id="exerciseCatalog">
 
             </div>
-        </section>
-        <h1>Exercises constructor</h1>
-        <div class="field">
-            <label for="inputField">Количество кругов:</label>
-            <input type="number" id="inputField" min="1" placeholder="введите число кругов">
+        </section class="constructor-exercises">
+        <div class="two-blocks">
+            <section>
+                <h2>Exercises constructor</h2>
+                <div class="field">
+                    <label for="inputField">Количество кругов:</label>
+                    <input type="number" id="inputField" min="1" placeholder="введите число кругов">
+                </div>
+
+                <div class="field">
+                    <label for="exerciseName">Название упражнения:</label>
+                    <input type="text" id="exerciseName" readonly>
+                </div>
+                <div class="field">
+                    <label for="exerciseReps">Количество повторений:</label>
+                    <input type="number" id="exerciseReps" min="1">
+                </div>
+
+                <button id="addExerciseButton">Добавить упражнение</button>
+                <button id="countButton">Count</button>
+                <p id="result"></p>
+            </section>
+
+            <section class="my-treining">
+                <h2>Моя тренировка</h2>
+                <ul id="exerciseList"></ul>
+            </section>
         </div>
-
-        <div class="field">
-            <label for="exerciseName">Название упражнения:</label>
-            <input type="text" id="exerciseName" readonly>
-        </div>
-        <div class="field">
-            <label for="exerciseReps">Количество повторений:</label>
-            <input type="number" id="exerciseReps" min="1">
-        </div>
-
-        <button id="addExerciseButton">Добавить упражнение</button>
-        <button id="countButton">Count</button>
-        <p id="result"></p>
-
-        <h2>Моя тренировка</h2>
-        <ul id="exerciseList"></ul>
-
-
     </main>
     <footer class="footer">
         <div class="footer__content">
