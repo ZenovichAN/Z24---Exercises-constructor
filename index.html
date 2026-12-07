@@ -14,39 +14,45 @@
 </head>
 
 <body>
-    <header class="header">
-        <div class="header__content">
-            <span class="header__icon">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="5" y="6" width="4" height="12" rx="1" />
-                    <rect x="15" y="6" width="4" height="12" rx="1" />
-                    <path d="M9 12h6" />
-                    <path d="M3 9v6" />
-                    <path d="M21 9v6" />
-                </svg>
-            </span>
+    <div class="top-section">
+        <img class="top-section__mountains" src="./assets/icons/mountains3.png" alt="изображение гор">
+        <!-- <img class="top-section__kettlebell" src="./assets/icons/kettlebell.png" alt="изображение гири"> -->
+        <img class="top-section__fog" src="./assets/icons/fog.png" alt="изображение гири">
+        <header class="header">
+            <div class="header__content">
+                <span class="header__icon">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="5" y="6" width="4" height="12" rx="1" />
+                        <rect x="15" y="6" width="4" height="12" rx="1" />
+                        <path d="M9 12h6" />
+                        <path d="M3 9v6" />
+                        <path d="M21 9v6" />
+                    </svg>
+                </span>
 
-            <div class="header__brand">
-                <span class="header__logo">Z24</span>
-                <span class="header__subtitle">Конструктор тренировок</span>
+                <div class="header__brand">
+                    <span class="header__logo">Z24</span>
+                    <span class="header__subtitle">Конструктор тренировок</span>
+                </div>
             </div>
-        </div>
-    </header>
-    <div class="animation-banner">
-        <div class="animation-banner__content">
-            <span>Движение начинается здесь</span>
+        </header>
+        <div class="animation-banner">
+            <div class="animation-banner__content">
+                <span>Движение начинается здесь</span>
+            </div>
         </div>
     </div>
     <main class="container">
-        <section class="exercise-catalog">
-            <h1>Выбери упражнение</h1>
+        <div class="tree-blocks">
+            <section class="exercise-catalog">
+                <h1>Выбери упражнение</h1>
 
-            <div class="exercise-catalog__list" id="exerciseCatalog">
+                <div class="exercise-catalog__list" id="exerciseCatalog">
 
-            </div>
-        </section>
-        <div class="two-blocks">
+                </div>
+            </section>
+
             <section class="exercise-constructor">
                 <h2>Exercises constructor</h2>
                 <div class="field">
@@ -66,7 +72,7 @@
                 <button id="addExerciseButton">Добавить упражнение</button>
                 <button id="countButton">Count</button>
 
-                <div class="field radio-class" >
+                <div class="field radio-class">
                     <label for="modeRounds"> По кругам</label>
                     <input type="radio" id="modeRounds" name="trainingMode" value="rounds" checked>
                 </div>

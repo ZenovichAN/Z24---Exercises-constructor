@@ -1,8 +1,9 @@
 .header {
-    background-color: #20282b;
+    /* border-radius: 10% ; */
+    background: transparent;
     color: white;
     padding: 16px;
-    height: 150px;
+    height: 72px;
 }
 
 .header__content {
@@ -36,6 +37,51 @@
 }
 
 .header__subtitle {
+    
     font-size: 12px;
     color: #b5c0c0;
+}
+
+/* .top-section{
+    
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+} */
+
+/* .top-section__image{
+    display: block;
+    width: 100%;
+    height: auto;
+} */
+
+.top-section{
+    position: relative;
+    background-image: url("../assets/icons/treeStretch.png");
+    overflow: hidden; /*не даст декоративным изображениям выходить за границы хедера*/
+}
+
+.top-section__mountains{
+    position: absolute;
+    bottom: 0%;
+    left: 0;
+    width: 100%;
+    height: auto;
+    z-index: 1;
+}
+
+/* .top-section__kettlebell{
+    position: absolute;
+    bottom: 20%;
+    right: 2%;
+    width: 47%;
+} */
+
+.top-section__fog{
+    position: absolute;
+    bottom: 0%;
+    right:3%;
+     width: 100%;
+     z-index: 1;
+     opacity: 0.4;
 }

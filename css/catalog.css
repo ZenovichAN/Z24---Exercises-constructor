@@ -9,7 +9,7 @@
     border-radius: 10%;
     background: transparent;
     cursor: pointer;
-    width: clamp(160px, 15vw, 200px);
+    width: clamp(145px, 15vw, 160px);
     flex-shrink: 0;
    
 }
@@ -45,4 +45,8 @@
 
 .exercise-card--selected {
     border: 2px solid #6b9f30;
+}
+.exercise-catalog{
+    background: #efefef;
+    border-radius: 5%;
 }

@@ -1,10 +1,21 @@
-.field{
-    display:flex;
+.field {
+    display: flex;
     flex-direction: column;
-   gap: 8px;
+    gap: 8px;
     margin-bottom: 16px;
 }
 
-.radio-class{
-    display:block;
+.radio-class {
+    display: block;
+}
+
+.exercise-constructor,
+.my-treining {
+    background: #efefef;
+    border-radius: 5%;
+}
+@media (max-width: 768px) {
+    .two-blocks {
+        grid-template-columns: 1fr;
+    }
 }

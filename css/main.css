@@ -18,16 +18,14 @@ body {
     padding: 24px;
     background-color: white;
     border-radius: 12px;
+    
 }
 
-.two-blocks{
-display: flex;
+.tree-blocks{
+    display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
 gap: 16px;
-margin-bottom: 16px;
-/* justify-content: space-around; */
-flex-grow: 1; /* позволяет элементу увеличиваться, занимая доступное место внутри flex*/
-margin-top: 40px;
-flex-wrap: wrap;
+/* margin-bottom: 16px; */
 }
 
 .exercise-constructor,
