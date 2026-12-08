@@ -10,6 +10,11 @@ const addExerciseButton = document.getElementById("addExerciseButton");
 const button = document.getElementById("countButton");
 const input = document.getElementById("inputField");
 const catalog = document.querySelector("#exerciseCatalog");
+const modeRounds = document.getElementById("modeRounds");
+const modeTime = document.getElementById("modeTime");
+const filterButtons = document.querySelectorAll(
+  ".exercise-catalog__filters button",
+);
 
 function deleteExercise(index) {
   exercises.splice(index, 1);
@@ -27,12 +32,12 @@ addExerciseButton.addEventListener("click", function () {
     return;
   } // проверка на пустое имя, количество повторений упражнений (не ноль и не минус), Это выражение возвращает true, когда число не целое
 
-  for (let i = 0; i < exercises.length; i++) {
-    if (exercises[i].name.toLowerCase() === name.toLowerCase()) {
-      alert("такое упражнение уже есть");
-      return;
-    }
-  }
+  // for (let i = 0; i < exercises.length; i++) {
+  //   if (exercises[i].name.toLowerCase() === name.toLowerCase()) {
+  //     alert("такое упражнение уже есть");
+  //     return;
+  //   }
+  // }
 
   exercises.push({ name, reps });
   renderExercises(exercises, exerciseList, deleteExercise);
@@ -60,31 +65,73 @@ button.addEventListener("click", function () {
 let selectedExercise = null;
 let selectedCard = null;
 
-for (let i = 0; i < catalogExercises.length; i++) {
-  const card = document.createElement("button");
-  const image = document.createElement("img");
-  const media = document.createElement("span");
-  const name = document.createElement("span");
-  name.textContent = catalogExercises[i].name;
-  media.className = "exercise-card__media";
-  name.className = "exercise-card__name";
-  card.className = "exercise-card";
+function renderCatalog(exercises) {
+  catalog.replaceChildren();
+  selectedCard = null;
+  selectedExercise = null;
+  exerciseName.value = "";
+  for (let i = 0; i < exercises.length; i++) {
+    const card = document.createElement("button");
+    const image = document.createElement("img");
+    const media = document.createElement("span");
+    const name = document.createElement("span");
+    name.textContent = exercises[i].name;
+    media.className = "exercise-card__media";
+    name.className = "exercise-card__name";
+    card.className = "exercise-card";
 
-  image.src = catalogExercises[i].image;
-  media.append(image);
-  card.append(media);
-  card.append(name);
-  catalog.append(card);
+    image.src = exercises[i].image;
+    media.append(image);
+    card.append(media);
+    card.append(name);
+    catalog.append(card);
 
-card.addEventListener("click", function (){
-selectedExercise = catalogExercises[i];
+    card.addEventListener("click", function () {
+      selectedExercise = exercises[i];
+      if (selectedCard !== null) {
+        selectedCard.classList.remove("exercise-card--selected");
+      }
+      card.classList.add("exercise-card--selected");
+      selectedCard = card;
 
-card.classList.add("exercise-card--selected");
-if (selectedCard !== null) {
-    selectedCard.classList.remove("exercise-card--selected");
+      exerciseName.value = selectedExercise.name;
+    });
+  }
 }
+renderCatalog(catalogExercises);
 
-card.classList.toggle("exercise-card--selected");
-console.log(selectedExercise);
+modeTime.addEventListener("click", function () {
+
+
+
+  console.log("Выбран режим по времени");
+});
+
+// function setActiveButton(buttons, activeButton, activeClass) {
+//     buttons.forEach(function(button) {
+//         button.classList.remove(activeClass);
+//     });
+
+//     activeButton.classList.add(activeClass);
+// }
+
+modeRounds.addEventListener("click", function () {
+  console.log("Выбран режим по кругам");
+});
+
+filterButtons.forEach(function (button) {
+  button.addEventListener("click", function () {
+    filterButtons.forEach(function (item) {
+      item.classList.remove("filter--active");
+    });
+
+    button.classList.add("filter--active");
+    const category = button.textContent.trim().toLowerCase();
+
+    const filteredExercises = catalogExercises.filter(function (exercise) {
+      return category === "все" || exercise.category === category;
+    });
+    renderCatalog(filteredExercises);
   });
-}
+});
+// catalog.replaceChildren();

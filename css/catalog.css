@@ -5,22 +5,19 @@
     gap: 8px;
     min-width: 0;
     padding: 0;
-    border: 1px solid black;
-    border-radius: 10%;
+    border-radius: 10px;
     background: transparent;
     cursor: pointer;
-    width: clamp(160px, 15vw, 200px);
-    flex-shrink: 0;
-   
+    width: 100%;
+    flex-shrink: 1;
 }
 
 .exercise-card__media {
     display: grid;
     place-items: center;
-    width: 100%;
-    aspect-ratio: 1;
-    border-radius: 10px;
-    background-color: #b7e36c;
+        width: 100%;
+    aspect-ratio: 220 / 132;
+       background-color: #b7e36c;
 }
 
 .exercise-card__media img {
@@ -35,14 +32,47 @@
     text-align: center;
 }
 
-.exercise-catalog__list{
-   border: 1px solid black;
-   display: flex;
-   
-   gap: 10px;
-   overflow-x: auto;
+.exercise-catalog__list {
+    /* border: 1px solid black; */
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    overflow-y: auto;
+    grid-auto-rows: auto;
+    max-height: 412px;
 }
 
 .exercise-card--selected {
     border: 2px solid #6b9f30;
+}
+.exercise-catalog {
+    background: #efefef;
+    border-radius: 5px;
+}
+
+.exercise-catalog__filters {
+    display: flex;
+    /* align-self: center; */
+    /* justify-content: space-around; */
+    
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+
+
+.exercise-catalog__filters button {
+    background-color: #303a3d;
+    color: #fff;
+    padding: 8px 12px;
+    border: none; /*убираем стандартную рамку.*/
+    border-radius: 6px;
+    cursor: pointer;
+    flex: 1;
+}
+
+.exercise-catalog__filters button.filter--active {
+    background-color: #b7e36c;
+    color: #20282b;
 }

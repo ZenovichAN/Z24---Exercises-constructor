@@ -1,0 +1,41 @@
+* {
+    box-sizing: border-box;
+}
+
+
+
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+ 
+    width: min(100% - 32px, 1200px);
+    margin: 24px auto;
+    padding: 24px;
+    background-color: white;
+    border-radius: 10px;
+
+}
+
+.tree-blocks{
+    display: grid;
+grid-template-columns: repeat(3, minmax(0, 1fr));
+gap: 16px;
+/* margin-bottom: 16px; */
+ min-width: 0;
+}
+
+.exercise-constructor,
+.my-treining{
+    flex-grow: 1; /* позволяет элементу увеличиваться, занимая доступное место внутри flex*/
+    flex-basis: 300px; /*задает исходный размер элемента вдоль главной оси Flexbox. с базовой ширины
+     300px, а если остается свободное место — может увеличиваться*/
+     
+}
