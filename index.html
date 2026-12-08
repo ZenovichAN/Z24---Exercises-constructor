@@ -46,8 +46,13 @@
     <main class="container">
         <div class="tree-blocks">
             <section class="exercise-catalog">
-                <h1>Выбери упражнение</h1>
-
+                <h2>Выбери упражнение</h2>
+                <div class="exercise-catalog__filters">
+                    <button>Все</button>
+                    <button>Силовые</button>
+                    <button>Кардио</button>
+                    <button>Кор</button>
+                </div>
                 <div class="exercise-catalog__list" id="exerciseCatalog">
 
                 </div>
@@ -55,11 +60,16 @@
 
             <section class="exercise-constructor">
                 <h2>Exercises constructor</h2>
+                
+                    <div class="training-modes">
+                        <input type="button" id="modeRounds" class="training-mode--active" value="По кругам">
+                        <input type="button" id="modeTime" value="По времени">
+                    </div>
+                    
                 <div class="field">
-                    <label for="inputField">Количество кругов:</label>
+                    <label for="inputField" id="roundsField">Количество кругов:</label>
                     <input type="number" id="inputField" min="1" placeholder="введите число кругов">
                 </div>
-
                 <div class="field">
                     <label for="exerciseName">Название упражнения:</label>
                     <input type="text" id="exerciseName" readonly>
@@ -72,14 +82,7 @@
                 <button id="addExerciseButton">Добавить упражнение</button>
                 <button id="countButton">Count</button>
 
-                <div class="field radio-class">
-                    <label for="modeRounds"> По кругам</label>
-                    <input type="radio" id="modeRounds" name="trainingMode" value="rounds" checked>
-                </div>
-                <div class="field radio-class">
-                    <label for="modeTime"> По времени</label>
-                    <input type="radio" id="modeTime" name="trainingMode" value="time">
-                </div>
+
                 <div class="field">
                     <Label for="trainingMinutes">Продолжительность тренировки</Label>
                     <input type="number" id="trainingMinutes" min="1">

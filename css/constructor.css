@@ -14,8 +14,33 @@
     background: #efefef;
     border-radius: 5%;
 }
+
+.training-modes{
+    display: flex;
+  gap: 8px;
+    
+}
+
+.training-modes input {
+    /* Обычное состояние */
+    background-color: #303a3d;
+    color: #fff;
+    padding: 8px 12px;
+    border: none; /*убираем стандартную рамку.*/
+    border-radius: 6px;
+    cursor: pointer;
+    flex: 1; /*заставит обе кнопки поровну поделить доступное пространство*/
+}
+
+.training-modes input.training-mode--active {
+    /* Активное состояние */
+    background-color: #b7e36c;
+    color: #20282b;
+}
+
 @media (max-width: 768px) {
     .tree-blocks {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
+        border-radius: 0;
     }
 }
