@@ -17,7 +17,7 @@
     place-items: center;
         width: 100%;
     aspect-ratio: 220 / 132;
-       background-color: #b7e36c;
+       background-color: #bdc1b5;
 }
 
 .exercise-card__media img {
@@ -43,7 +43,7 @@
 }
 
 .exercise-card--selected {
-    border: 2px solid #6b9f30;
+    border: 2px solid #bdc1b5;
 }
 .exercise-catalog {
     background: #efefef;
@@ -73,6 +73,6 @@
 }
 
 .exercise-catalog__filters button.filter--active {
-    background-color: #b7e36c;
+    background-color: #bdc1b5;
     color: #20282b;
 }

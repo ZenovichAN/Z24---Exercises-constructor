@@ -15,6 +15,11 @@ const modeTime = document.getElementById("modeTime");
 const filterButtons = document.querySelectorAll(
   ".exercise-catalog__filters button",
 );
+const modeButtons = document.querySelectorAll(".training-modes input");
+const roundsField = document.getElementById("roundsField");
+const timeField = document.getElementById("timeField");
+
+
 
 function deleteExercise(index) {
   exercises.splice(index, 1);
@@ -100,32 +105,48 @@ function renderCatalog(exercises) {
 }
 renderCatalog(catalogExercises);
 
+
+
+
 modeTime.addEventListener("click", function () {
-
-
-
   console.log("Выбран режим по времени");
+  setActiveButton(modeButtons, modeTime, "training-mode--active");
+  roundsField.hidden = true;
+  timeField.hidden = false;
 });
-
-// function setActiveButton(buttons, activeButton, activeClass) {
-//     buttons.forEach(function(button) {
-//         button.classList.remove(activeClass);
-//     });
-
-//     activeButton.classList.add(activeClass);
-// }
 
 modeRounds.addEventListener("click", function () {
   console.log("Выбран режим по кругам");
+  setActiveButton(modeButtons, modeRounds, "training-mode--active");
+  roundsField.hidden = false;
+  timeField.hidden = true;
 });
+
+
+
+
+function setActiveButton(buttons, activeButton, activeClass) {
+    buttons.forEach(function(button) {
+        button.classList.remove(activeClass);
+    });
+
+    activeButton.classList.add(activeClass);
+}
+
+
+
+
+
+
+
 
 filterButtons.forEach(function (button) {
   button.addEventListener("click", function () {
-    filterButtons.forEach(function (item) {
-      item.classList.remove("filter--active");
-    });
 
-    button.classList.add("filter--active");
+
+    setActiveButton(filterButtons, button, "filter--active");
+
+
     const category = button.textContent.trim().toLowerCase();
 
     const filteredExercises = catalogExercises.filter(function (exercise) {
@@ -135,3 +156,9 @@ filterButtons.forEach(function (button) {
   });
 });
 // catalog.replaceChildren();
+// 1. forEach() находит каждую кнопку и назначает ей слушатель.
+// 2. Пользователь нажимает «Кардио».
+// 3. Слушатель запускает свою функцию.
+// 4. setActiveButton() переключает зелёную подсветку.
+// 5. filter() отбирает упражнения.
+// 6. renderCatalog() показывает их.

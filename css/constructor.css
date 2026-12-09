@@ -34,7 +34,7 @@
 
 .training-modes input.training-mode--active {
     /* Активное состояние */
-    background-color: #b7e36c;
+    background-color: #bdc1b5;
     color: #20282b;
 }
 
@@ -43,4 +43,8 @@
         grid-template-columns: minmax(0, 1fr);
         border-radius: 0;
     }
+}
+
+.field[hidden] {
+    display: none;
 }
