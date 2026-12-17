@@ -14,7 +14,7 @@
     gap: 12px;
 }
 
-.header__icon {
+/* .header__icon {
     display: grid;
     place-items: center;
     width: 46px;
@@ -23,17 +23,18 @@
     border-radius: 10px;
     background-color: #b7e36c;
     color: #20282b;
-}
+} */
 
-.header__brand {
+/* .header__brand {
     display: flex;
     flex-direction: column;
     gap: 3px;
-}
+} */
 
 .header__logo {
     font-size: 24px;
     font-weight: 700;
+    color: #20282b;
 }
 
 .header__subtitle {
@@ -56,19 +57,19 @@
 } */
 
 .top-section{
-    position: relative;
-    background-image: url("../assets/icons/treeStretch.png");
+    /* position: relative; */
+    /* background-image: url("../assets/icons/treeStretch.png"); */
     overflow: hidden; /*не даст декоративным изображениям выходить за границы хедера*/
 }
 
-.top-section__mountains{
+/* .top-section__mountains{
     position: absolute;
     bottom: 0%;
     left: 0;
     width: 100%;
     height: auto;
     z-index: 1;
-}
+} */
 
 /* .top-section__kettlebell{
     position: absolute;
@@ -77,11 +78,11 @@
     width: 47%;
 } */
 
-.top-section__fog{
+/* .top-section__fog{
     position: absolute;
     bottom: 0%;
     right:3%;
      width: 100%;
      z-index: 1;
      opacity: 0.4;
-}
+} */

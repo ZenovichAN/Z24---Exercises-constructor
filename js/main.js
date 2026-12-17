@@ -55,7 +55,9 @@ addExerciseButton.addEventListener("click", function () {
 });
 
 button.addEventListener("click", function () {
-  const rounds = Number(input.value);
+if(modeRounds.classList.contains("training-mode--active")){
+  console.log("Режим по кругам");
+   const rounds = Number(input.value);
 
   if (rounds <= 0 || !Number.isInteger(rounds)) {
     // проверяет не ввели ли дробное число
@@ -63,8 +65,11 @@ button.addEventListener("click", function () {
     return;
   }
   const totalReps = getTotalReps(exercises) * rounds; // количество упражнений умножает на заданные круги
-
-  result.textContent = `Общее количество повторений: ${totalReps}`;
+result.textContent = `Общее количество повторений: ${totalReps}`;
+}
+else {
+    console.log("Расчёт по времени");
+}
 });
 
 let selectedExercise = null;
